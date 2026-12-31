@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# IDE
+.idea/
+
+# Development tools
+.ruff_cache/
+.pytest_cache/
+__pycache__/
+
+# Generated data
+data/raw/progit/
+data/indexes/
+data/processed/
